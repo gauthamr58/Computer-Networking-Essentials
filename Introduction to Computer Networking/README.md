@@ -44,3 +44,82 @@ Features of Hub
 - Does not maintain a MAC address table.
 - Does not inspect IP addresses.
 - Rarely used in modern networks.
+
+## 2. Switch
+
+A network switch is a networking device that connects multiple devices, such as computers, laptops, printers, servers and wireless access points, within a Local Area Network (LAN).
+
+It uses MAC addresses to forward data to the appropriate destination device.
+
+A traditional network switch operates at Layer 2 (Data Link Layer) of the OSI model.
+
+              Computer A (Sender)
+                      |
+                      ▼
+                 ┌────────┐
+                 │ SWITCH │
+                 └────────┘
+                 /    |    \
+                |     ▼     |
+              PC-B   PC-C   PC-D
+                   Receiver
+
+
+If Computer A sends data to Computer C and the switch already knows Computer C's MAC address, it forwards the frame only to Computer C's port.
+
+Features of Switch
+- Operates primarily at Layer 2.
+- Uses MAC addresses for forwarding.
+- Maintains a MAC address table.
+- Supports full-duplex communication.
+- Provides dedicated bandwidth per port.
+- Separates collision domains.
+- Supports VLANs on suitable managed switches.
+- Provides better traffic isolation than a hub.
+- Commonly used in modern enterprise networks.
+
+## 3. Router
+
+A Router is a networking device that connects two or more different IP networks and forwards data packets based on their destination IP addresses.
+
+It operates at the Network Layer (Layer 3) of the OSI model.
+
+### Working of Router
+
+                INTERNET
+                    |
+               ┌────────┐
+               │ ROUTER │
+               └────────┘
+                /      \
+               /        \
+          Network A    Network B
+        192.168.1.0    192.168.2.0
+             /24           /24
+             |              |
+          Switch A       Switch B
+           /    \         /    \
+         PC1    PC2     PC3    PC4
+
+
+When PC1 wants to communicate with PC3, a router or another Layer 3 device is required because they belong to different IP networks.
+
+Features of Router
+- Operates at Layer 3.
+- Uses IP addresses for packet forwarding.
+- Maintains a routing table.
+- Connects different networks.
+- Separates broadcast domains.
+- Supports static and dynamic routing.
+- Selects routes according to routing rules and metrics.
+- Can support NAT, DHCP, VPN and firewall functionality.
+- Commonly connects LAN and WAN networks.
+
+What is a routing table?
+A routing table contains information about destination networks and the paths used to reach them.
+
+### 4. Repeater
+
+A Repeater is a networking device that receives weak or degraded signals, regenerates them and retransmits them to extend the communication distance.
+
+It operates at the Physical Layer (Layer 1)
