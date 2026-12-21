@@ -123,3 +123,15 @@ A routing table contains information about destination networks and the paths us
 A Repeater is a networking device that receives weak or degraded signals, regenerates them and retransmits them to extend the communication distance.
 
 It operates at the Physical Layer (Layer 1)
+
+| Feature | Hub | Switch | Router |
+|---|---|---|---|
+| OSI Layer | Layer 1 | Layer 2 | Layer 3 |
+| Layer Name | Physical Layer | Data Link Layer | Network Layer |
+| Main Function | Repeats signals | Connects LAN devices | Connects different networks |
+| Address Used | None | MAC Address | IP Address |
+| Data Unit | Bits | Frames | Packets |
+| Forwarding Method | All other ports | Based on destination MAC | Based on destination IP |
+| Address Table | No table | MAC Address Table | Routing Table |
+| Intelligence | No address-based decisions | MAC-based decisions | IP-based decisions |
+| Communication Mode | Half Duplex | Usually Full Duplex | Usually Full Duplex on Ethernet |
